@@ -7,7 +7,7 @@ export default function WeddingDetails() {
   const [copied, setCopied] = useState(false);
 
   const copyAddress = () => {
-    navigator.clipboard.writeText("JVS Sakthi Mahal, Tindivanam – 604001, Tamil Nadu");
+    navigator.clipboard.writeText("M Weddings & Conventions, Vanagaram, Chennai – 600095, Tamil Nadu");
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
   };
@@ -67,7 +67,7 @@ export default function WeddingDetails() {
               <div className="space-y-2 pt-2 border-t border-gold-500/15">
                 <div className="flex items-center gap-3 text-sm text-ivory/90 font-medium">
                   <Calendar className="w-4 h-4 text-gold-400" />
-                  <span>Sunday, 06 September 2026</span>
+                  <span>Tuesday, 22 June 2027</span>
                 </div>
                 <div className="flex items-center gap-3 text-sm text-ivory/80">
                   <Clock className="w-4 h-4 text-gold-400" />
@@ -123,11 +123,11 @@ export default function WeddingDetails() {
               <div className="space-y-2 pt-2 border-t border-gold-500/20">
                 <div className="flex items-center gap-3 text-sm text-gold-200 font-semibold">
                   <Calendar className="w-4 h-4 text-gold-400" />
-                  <span>Monday, 07 September 2026</span>
+                  <span>Wednesday, 23 June 2027</span>
                 </div>
                 <div className="flex items-center gap-3 text-sm text-ivory/90">
                   <Clock className="w-4 h-4 text-gold-400" />
-                  <span>6:00 AM – 7:30 AM</span>
+                  <span>9:00 AM – 10:00 AM</span>
                 </div>
               </div>
             </div>
@@ -174,17 +174,17 @@ export default function WeddingDetails() {
               </div>
               <div className="space-y-1 pt-2 border-t border-gold-500/15">
                 <p className="font-serif text-lg font-bold text-gold-200">
-                  JVS SAKTHI MAHAL
+                  M WEDDINGS & CONVENTIONS
                 </p>
                 <p className="text-sm text-ivory/70">
-                  Tindivanam – 604001, Tamil Nadu
+                  Vanagaram, Chennai – 600095, Tamil Nadu
                 </p>
               </div>
             </div>
 
             <div className="space-y-2 pt-4 border-t border-gold-500/15">
               <a
-                href="https://maps.google.com/?q=JVS+Sakthi+Mahal+Tindivanam"
+                href="https://maps.google.com/?q=M+Weddings+and+Conventions+Chennai"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-full py-2.5 px-4 rounded-xl bg-gold-500/15 hover:bg-gold-500/25 border border-gold-400/30 text-gold-200 text-xs font-cinzel tracking-wider uppercase flex items-center justify-center gap-2 transition-colors"

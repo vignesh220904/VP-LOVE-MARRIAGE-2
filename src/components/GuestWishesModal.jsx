@@ -8,7 +8,7 @@ const WHATSAPP_NUMBER = "919499912508";
 const DEFAULT_BLESSINGS = [
   {
     name: "Anand & Divya",
-    message: "Wishing Gokul and Kavipriya a lifetime of abundant happiness, peace, and eternal love! Congratulations!",
+    message: "Wishing Vikki and Pappu a lifetime of abundant happiness, peace, and eternal love! Congratulations!",
     date: "Just now",
   },
   {
@@ -30,7 +30,7 @@ export default function GuestWishesModal({ isOpen, onClose }) {
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
-    const saved = localStorage.getItem('gk_wedding_wishes');
+    const saved = localStorage.getItem('vp_wedding_wishes');
     if (saved) {
       try {
         setWishes(JSON.parse(saved));
@@ -57,7 +57,7 @@ export default function GuestWishesModal({ isOpen, onClose }) {
 
     const updated = [newWish, ...wishes];
     setWishes(updated);
-    localStorage.setItem('gk_wedding_wishes', JSON.stringify(updated));
+    localStorage.setItem('vp_wedding_wishes', JSON.stringify(updated));
     setSubmitted(true);
 
     // Trigger luxury golden confetti
@@ -70,10 +70,10 @@ export default function GuestWishesModal({ isOpen, onClose }) {
 
     // Prepare WhatsApp Message Link
     const formattedText = encodeURIComponent(
-      `💐 *Sacred Wedding Blessings for Gokul M & Kavipriya B* 💐\n\n` +
+      `💐 *Sacred Wedding Blessings for Vikki & Pappu* 💐\n\n` +
       `👤 *From:* ${trimmedName}\n\n` +
       `💌 *Blessings:* ${trimmedMsg}\n\n` +
-      `✨ Forever Begins • 06 & 07 September 2026 ✨`
+      `✨ Forever Begins • 22 & 23 June 2027 ✨`
     );
     const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${formattedText}`;
 
@@ -113,7 +113,7 @@ export default function GuestWishesModal({ isOpen, onClose }) {
               Sacred Guestbook
             </div>
             <h3 className="font-cinzel text-2xl sm:text-3xl font-bold text-gold-gradient">
-              BLESS GOKUL & KAVIPRIYA
+              BLESS VIKKI & PAPPU
             </h3>
             <p className="font-cormorant italic text-sm text-ivory/70">
               Your heartfelt words and blessings will be sent directly to WhatsApp (9499912508)
@@ -146,7 +146,7 @@ export default function GuestWishesModal({ isOpen, onClose }) {
                 <textarea
                   required
                   rows="3"
-                  placeholder="Write your prayers and warm wishes for Gokul and Kavipriya..."
+                  placeholder="Write your prayers and warm wishes for Vikki and Pappu..."
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   className="w-full px-4 py-2.5 rounded-xl bg-noir-800 border border-gold-500/30 text-ivory placeholder:text-ivory/30 focus:outline-none focus:border-gold-400 text-sm resize-none"

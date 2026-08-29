@@ -55,7 +55,7 @@ export default function EndingSection({ onOpenWishes }) {
             WE BEGIN FOREVER
           </h2>
           <div className="font-script text-3xl sm:text-4xl text-gold-200 pt-1">
-            Gokul M & Kavipriya B
+            Vikki & Pappu
           </div>
         </div>
 
@@ -73,7 +73,7 @@ export default function EndingSection({ onOpenWishes }) {
         {/* Monogram */}
         <div className="pt-4">
           <span className="font-cinzel text-xl tracking-[0.3em] text-gold-400/90 font-bold">
-            G × K
+            V × P
           </span>
         </div>
 
@@ -81,9 +81,9 @@ export default function EndingSection({ onOpenWishes }) {
 
       {/* Copyright */}
       <div className="relative z-10 pt-8 border-t border-gold-500/10 w-full max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between text-[10px] font-sans text-ivory/50 tracking-wider">
-        <p>© 2026 FOREVER — Gokul M & Kavipriya B Wedding Story</p>
+        <p>© 2027 FOREVER — Vikki & Pappu Wedding Story</p>
         <p className="font-cinzel text-gold-400/70 pt-1 sm:pt-0">
-          JVS Sakthi Mahal • Tindivanam – 604001
+          M Weddings & Conventions • Chennai
         </p>
       </div>
 

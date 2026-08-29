@@ -108,7 +108,7 @@ export default function LoadingScreen({ onFinish }) {
                     className="text-center"
                   >
                     <span className="font-cinzel text-xl md:text-2xl font-bold tracking-[0.2em] text-gold-gradient">
-                      G × K
+                      V × P
                     </span>
                   </motion.div>
                 )}

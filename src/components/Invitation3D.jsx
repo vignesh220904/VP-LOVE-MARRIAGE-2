@@ -54,7 +54,7 @@ export default function Invitation3D() {
               {/* Gold Wax Seal */}
               <div className="relative z-10 w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-gradient-to-br from-gold-300 via-gold-500 to-gold-700 shadow-lg border border-[#FFE8A3] flex flex-col items-center justify-center p-1 text-noir-900">
                 <span className="font-cinzel text-base sm:text-lg font-bold tracking-widest text-noir-900">
-                  G × K
+                  V × P
                 </span>
                 <span className="text-[8px] font-sans tracking-widest uppercase font-semibold text-noir-900/80">
                   Tap to Open
@@ -64,7 +64,7 @@ export default function Invitation3D() {
               {/* Couple Names */}
               <div className="text-center space-y-0.5">
                 <p className="font-cinzel text-xs tracking-[0.2em] uppercase text-gold-900 font-bold">
-                  Gokul M & Kavipriya B
+                  Vikki & Pappu
                 </p>
               </div>
             </div>
@@ -81,8 +81,8 @@ export default function Invitation3D() {
                 onClick={() => setIsZoomed(true)}
               >
                 <img
-                  src="/GK6.png"
-                  alt="Official Wedding Invitation Card - Gokul M & Kavipriya B"
+                  src="/INVATATION.png"
+                  alt="Official Wedding Invitation Card - Vikki & Pappu"
                   className="w-full h-full object-cover object-top"
                   loading="lazy"
                   decoding="async"
@@ -130,8 +130,8 @@ export default function Invitation3D() {
                 ✕
               </button>
               <img
-                src="/GK6.png"
-                alt="High Resolution Wedding Invitation - Gokul M & Kavipriya B"
+                src="/INVATATION.png"
+                alt="High Resolution Wedding Invitation - Vikki & Pappu"
                 className="w-full h-auto rounded-xl object-contain"
               />
             </div>

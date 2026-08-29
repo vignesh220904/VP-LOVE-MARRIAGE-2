@@ -17,12 +17,12 @@ export default function FinalHero() {
           </div>
         </div>
 
-        {/* Wedding Film Poster Composition: GK5.png */}
+        {/* Wedding Film Poster Composition: VP2.png */}
         <div className="relative max-w-[280px] sm:max-w-[360px] md:max-w-[420px] mx-auto w-full aspect-[2/3] rounded-t-full p-2.5 sm:p-3 bg-gradient-to-b from-gold-300 via-gold-500 to-noir-900 border border-gold-400 shadow-2xl">
           <div className="relative w-full h-full rounded-t-full overflow-hidden bg-noir-900">
             <img
-              src="/GK5.png"
-              alt="Gokul M & Kavipriya B Final Showcase Portrait"
+              src="/VP2.png"
+              alt="Vikki & Pappu Final Showcase Portrait"
               className="w-full h-full object-cover object-top filter brightness-[1.02] contrast-[1.02]"
               loading="lazy"
               decoding="async"
@@ -32,7 +32,7 @@ export default function FinalHero() {
 
           <div className="absolute -bottom-6 inset-x-2 sm:inset-x-6 bg-noir-900/95 border border-gold-400/60 py-3 px-4 rounded-xl shadow-xl space-y-0.5">
             <h1 className="font-cinzel text-base sm:text-xl font-bold tracking-[0.12em] text-gold-gradient">
-              GOKUL M & KAVIPRIYA B
+              VIKKI & PAPPU
             </h1>
             <p className="font-sans text-[10px] uppercase tracking-[0.2em] text-gold-300/80 font-medium">
               Two Souls • One Beautiful Forever
@@ -45,7 +45,7 @@ export default function FinalHero() {
           <div className="flex items-center justify-center gap-4">
             <div className="h-[1px] w-12 sm:w-20 bg-gradient-to-r from-transparent to-gold-400" />
             <span className="font-cinzel text-xs sm:text-sm tracking-[0.25em] font-semibold text-gold-200">
-              06 • 07 SEPTEMBER 2026
+              22 • 23 JUNE 2027
             </span>
             <div className="h-[1px] w-12 sm:w-20 bg-gradient-to-l from-transparent to-gold-400" />
           </div>

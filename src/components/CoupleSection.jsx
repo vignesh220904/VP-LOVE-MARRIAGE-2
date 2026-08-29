@@ -36,7 +36,7 @@ export default function CoupleSection() {
                 The Groom
               </span>
               <h3 className="font-cinzel text-xl sm:text-2xl font-bold text-ivory">
-                GOKUL M
+                VIKKI
               </h3>
               <p className="font-sans text-xs sm:text-sm text-ivory/70 leading-relaxed">
                 A gentleman of warmth, determination, and quiet grace, embarking on life’s greatest adventure hand in hand with his beloved.
@@ -48,7 +48,7 @@ export default function CoupleSection() {
                 The Bride
               </span>
               <h3 className="font-cinzel text-xl sm:text-2xl font-bold text-ivory">
-                KAVIPRIYA B
+                PAPPU
               </h3>
               <p className="font-sans text-xs sm:text-sm text-ivory/70 leading-relaxed">
                 Radiating elegance, affection, and joyful laughter, bringing boundless color and happiness into their shared future.
@@ -61,8 +61,8 @@ export default function CoupleSection() {
             <div className="relative w-full max-w-[280px] sm:max-w-[340px] md:max-w-md aspect-[2/3] rounded-t-full p-2.5 sm:p-3.5 bg-gradient-to-b from-gold-400/30 via-gold-600/15 to-noir-900 border border-gold-400/35 shadow-2xl">
               <div className="relative w-full h-full rounded-t-full overflow-hidden bg-noir-900">
                 <img
-                  src="/GK3.png"
-                  alt="Gokul M & Kavipriya B Seated Couple Portrait"
+                  src="/VP3.png"
+                  alt="Vikki & Pappu Seated Couple Portrait"
                   className="w-full h-full object-cover object-center filter contrast-[1.02] brightness-[1.01]"
                   loading="lazy"
                   decoding="async"
@@ -72,7 +72,7 @@ export default function CoupleSection() {
 
               <div className="absolute -bottom-3 right-4 sm:right-6 bg-noir-900/90 px-4 py-1.5 rounded-lg border border-gold-400/40 shadow-lg text-left hidden sm:block">
                 <p className="font-cinzel text-[9px] tracking-[0.2em] uppercase text-gold-400">
-                  Gokul M & Kavipriya B
+                  Vikki & Pappu
                 </p>
               </div>
             </div>

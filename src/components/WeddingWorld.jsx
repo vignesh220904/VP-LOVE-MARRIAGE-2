@@ -246,13 +246,13 @@ export default function WeddingWorld() {
                 Sanctum of Union
               </span>
               <h3 className="font-cinzel text-xl sm:text-3xl font-bold text-gold-gradient">
-                JVS SAKTHI MAHAL
+                M WEDDINGS & CONVENTIONS
               </h3>
               <p className="font-script text-2xl sm:text-3xl text-gold-200">
-                Gokul M & Kavipriya B
+                Vikki & Pappu
               </p>
               <p className="font-cormorant text-sm sm:text-base text-ivory/80 italic">
-                Where thousands of blessings converge on the 6th & 7th of September
+                Where thousands of blessings converge on the 22nd & 23rd of June
               </p>
             </motion.div>
           )}

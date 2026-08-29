@@ -9,13 +9,13 @@ export default function CoupleEntrance() {
     >
       <div className="max-w-6xl mx-auto w-full relative z-20 flex flex-col lg:flex-row items-center justify-between gap-8 md:gap-12">
         
-        {/* Left Column: Couple Entrance Visual (GK4.png) */}
+        {/* Left Column: Couple Entrance Visual (VP4.png) */}
         <div className="flex-1 relative flex justify-center w-full max-w-[280px] sm:max-w-[340px] md:max-w-md">
           <div className="relative w-full aspect-[2/3] rounded-3xl p-2.5 bg-gradient-to-b from-gold-400/35 via-gold-600/15 to-noir-900 border border-gold-400/40 shadow-2xl">
             <div className="relative w-full h-full rounded-2xl overflow-hidden bg-noir-900">
               <img
-                src="/GK4.png"
-                alt="Gokul M & Kavipriya B Wedding Entrance"
+                src="/VP4.png"
+                alt="Vikki & Pappu Wedding Entrance"
                 className="w-full h-full object-cover object-top filter brightness-[1.02] contrast-[1.02]"
                 loading="lazy"
                 decoding="async"
@@ -54,11 +54,11 @@ export default function CoupleEntrance() {
           <div className="pt-2 grid grid-cols-2 gap-3 max-w-xs mx-auto lg:mx-0">
             <div className="p-3 rounded-xl luxury-card text-center space-y-0.5">
               <span className="font-cinzel text-[10px] text-gold-400 uppercase tracking-widest block">Groom</span>
-              <span className="font-serif text-sm font-bold text-ivory">Gokul M</span>
+              <span className="font-serif text-sm font-bold text-ivory">Vikki</span>
             </div>
             <div className="p-3 rounded-xl luxury-card text-center space-y-0.5">
               <span className="font-cinzel text-[10px] text-gold-400 uppercase tracking-widest block">Bride</span>
-              <span className="font-serif text-sm font-bold text-ivory">Kavipriya B</span>
+              <span className="font-serif text-sm font-bold text-ivory">Pappu</span>
             </div>
           </div>
         </div>

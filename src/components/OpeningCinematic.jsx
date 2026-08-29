@@ -160,7 +160,7 @@ export default function OpeningCinematic({ onContinue }) {
         {/* Couple Names */}
         <div className="space-y-2 sm:space-y-3">
           <h1 className="font-cinzel text-3xl sm:text-5xl md:text-6xl font-bold tracking-[0.1em] text-gold-gradient">
-            GOKUL M
+            VIKKI
           </h1>
 
           <div className="flex items-center justify-center gap-3 my-1">
@@ -170,7 +170,7 @@ export default function OpeningCinematic({ onContinue }) {
           </div>
 
           <h2 className="font-cinzel text-3xl sm:text-5xl md:text-6xl font-bold tracking-[0.1em] text-gold-gradient">
-            KAVIPRIYA B
+            PAPPU
           </h2>
         </div>
 

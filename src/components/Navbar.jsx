@@ -75,7 +75,7 @@ export default function Navbar({ onOpenWishes }) {
               FOREVER
             </span>
             <span className="text-[10px] uppercase font-sans tracking-widest text-gold-300/60 hidden sm:inline-block border-l border-gold-500/30 pl-2.5">
-              Gokul & Kavipriya
+              Vikki & Pappu
             </span>
           </a>
 
@@ -129,7 +129,7 @@ export default function Navbar({ onOpenWishes }) {
 
           <div className="space-y-6 text-center w-full max-w-xs">
             <div className="font-script text-4xl text-gold-300 mb-4">
-              Gokul & Kavipriya
+              Vikki & Pappu
             </div>
             {navLinks.map((link) => (
               <div key={link.name}>

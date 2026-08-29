@@ -42,10 +42,10 @@ export default function PremiumFrame() {
           {/* Inner Ornate Filigree Border */}
           <div className="relative w-full aspect-[3/4] rounded-2xl overflow-hidden border-2 border-gold-300/60 bg-noir-900 shadow-inner group">
             
-            {/* Genuine GK7.png Asset */}
+            {/* Genuine VP1.png Asset */}
             <motion.img
-              src="/GK7.png"
-              alt="Gokul M & Kavipriya B Framed Wedding Artwork"
+              src="/VP1.png"
+              alt="Vikki & Pappu Framed Wedding Artwork"
               className="w-full h-full object-cover object-top filter brightness-[1.02] contrast-[1.03] transition-transform duration-1000 group-hover:scale-105"
             />
 
@@ -56,10 +56,10 @@ export default function PremiumFrame() {
             <div className="absolute bottom-4 inset-x-8 bg-noir-900/90 backdrop-blur-md border border-gold-400/50 py-2.5 px-4 rounded-xl shadow-xl flex items-center justify-between">
               <div>
                 <p className="font-cinzel text-[11px] font-bold text-gold-gradient tracking-wider text-left">
-                  GOKUL M & KAVIPRIYA B
+                  VIKKI & PAPPU
                 </p>
                 <p className="text-[9px] font-sans uppercase tracking-widest text-gold-300/70 text-left">
-                  Forever • September 2026
+                  Forever • June 2027
                 </p>
               </div>
               <div className="text-gold-400 font-cinzel text-xs">✦</div>

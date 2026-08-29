@@ -51,13 +51,13 @@ export default function HeroSection() {
             </p>
             
             <h1 className="font-cinzel text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight text-gold-gradient">
-              GOKUL M
+              VIKKI
             </h1>
             <p className="font-script text-3xl sm:text-4xl md:text-5xl text-gold-200 lg:-my-2">
               &
             </p>
             <h2 className="font-cinzel text-3xl sm:text-5xl md:text-6xl font-bold tracking-tight text-gold-gradient">
-              KAVIPRIYA B
+              PAPPU
             </h2>
           </div>
 
@@ -69,11 +69,11 @@ export default function HeroSection() {
           <div className="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 text-xs font-cinzel tracking-widest text-gold-300">
             <div className="px-3.5 py-2 rounded-xl bg-noir-800/80 border border-gold-500/20">
               <span className="text-ivory/60 block text-[9px] uppercase tracking-wider">Reception</span>
-              <span className="font-semibold text-gold-200">06 September</span>
+              <span className="font-semibold text-gold-200">22 June</span>
             </div>
             <div className="px-3.5 py-2 rounded-xl bg-noir-800/80 border border-gold-500/20">
               <span className="text-ivory/60 block text-[9px] uppercase tracking-wider">Muhurtham</span>
-              <span className="font-semibold text-gold-200">07 September</span>
+              <span className="font-semibold text-gold-200">23 June</span>
             </div>
           </div>
         </motion.div>
@@ -87,10 +87,10 @@ export default function HeroSection() {
           <div className="relative w-full aspect-[2/3] rounded-t-full p-2.5 sm:p-3 bg-gradient-to-b from-gold-500/30 via-gold-700/10 to-transparent gold-border-glow">
             
             <div className="relative w-full h-full rounded-t-full overflow-hidden bg-noir-900 shadow-2xl">
-              {/* Couple Image GK1.png */}
+              {/* Couple Image VP1.png */}
               <img
-                src="/GK1.png"
-                alt="Gokul M & Kavipriya B Wedding Portrait"
+                src="/VP1.png"
+                alt="Vikki & Pappu Wedding Portrait"
                 className="w-full h-full object-cover object-top filter brightness-[1.02] contrast-[1.02]"
                 loading="eager"
                 fetchPriority="high"
@@ -106,7 +106,7 @@ export default function HeroSection() {
             {/* Corner Decorative Ornaments */}
             <div className="absolute -bottom-3 left-1/2 -translate-x-1/2 px-5 py-1 bg-noir-900 border border-gold-400/50 rounded-full shadow-lg">
               <span className="font-cinzel text-[9px] sm:text-[10px] tracking-[0.25em] uppercase text-gold-200 whitespace-nowrap">
-                Gokul & Kavipriya
+                Vikki & Pappu
               </span>
             </div>
           </div>

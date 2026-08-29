@@ -8,7 +8,7 @@ const CHAPTERS = [
     tag: "CHAPTER 01",
     title: "A PROMISE",
     subtitle: "Where destinies align and hearts make a quiet, sacred vow.",
-    image: "/GK2.png",
+    image: "/VP4.png",
     story: "In every glance, a thousand unspoken dreams found their purpose. A promise made not just for today, but for every tomorrow that awaits.",
     location: "First Chapter",
   },
@@ -17,7 +17,7 @@ const CHAPTERS = [
     tag: "CHAPTER 02",
     title: "A JOURNEY",
     subtitle: "Stepping through time, hand in hand, with laughter and faith.",
-    image: "/GK4.png",
+    image: "/VP8.png",
     story: "Through shared horizons and gentle conversations, two paths seamlessly intertwined into a harmonious journey of unconditional companionship.",
     location: "Shared Horizons",
   },
@@ -26,7 +26,7 @@ const CHAPTERS = [
     tag: "CHAPTER 03",
     title: "A LIFETIME",
     subtitle: "Rooted in tradition, blossoming into an eternal celebration.",
-    image: "/GK5.png",
+    image: "/VP7.png",
     story: "Surrounded by the warmth of family, sacred rituals, and divine grace, their devotion grows deeper with every passing sunrise.",
     location: "Sacred Bond",
   },
@@ -34,8 +34,8 @@ const CHAPTERS = [
     id: 4,
     tag: "CHAPTER 04",
     title: "FOREVER",
-    subtitle: "Gokul M & Kavipriya B — Two Souls, One Beautiful Forever.",
-    image: "/GK1.png",
+    subtitle: "Vikki & Pappu — Two Souls, One Beautiful Forever.",
+    image: "/VP2.png",
     story: "Today begins the endless symphony of love, honored under holy mantras, scented blossoms, and the blessings of everyone they cherish.",
     location: "The Wedding Day",
   },
@@ -107,7 +107,7 @@ export default function StorySection() {
                 <div className="relative w-full max-w-[280px] sm:max-w-[340px] md:max-w-md aspect-[3/4] rounded-2xl overflow-hidden border border-gold-400/40 shadow-xl">
                   <img
                     src={activeChapter.image}
-                    alt={`${activeChapter.title} - Gokul M & Kavipriya B`}
+                    alt={`${activeChapter.title} - Vikki & Pappu`}
                     className="w-full h-full object-cover object-top filter brightness-[1.02] contrast-[1.02]"
                     loading="lazy"
                     decoding="async"
