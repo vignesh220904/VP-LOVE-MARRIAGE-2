@@ -1,4 +1,5 @@
 import React from 'react';
+import { motion } from 'framer-motion';
 import { Sparkles } from 'lucide-react';
 
 export default function FinalHero() {
@@ -18,7 +19,12 @@ export default function FinalHero() {
         </div>
 
         {/* Wedding Film Poster Composition: VP2.png */}
-        <div className="relative max-w-[280px] sm:max-w-[360px] md:max-w-[420px] mx-auto w-full aspect-[2/3] rounded-t-full p-2.5 sm:p-3 bg-gradient-to-b from-gold-300 via-gold-500 to-noir-900 border border-gold-400 shadow-2xl">
+        <motion.div
+          style={{ perspective: 1000, transformStyle: "preserve-3d" }}
+          whileHover={{ rotateY: -10, rotateX: 5, scale: 1.03 }}
+          transition={{ type: "spring", stiffness: 200, damping: 25 }}
+          className="relative max-w-[280px] sm:max-w-[360px] md:max-w-[420px] mx-auto w-full aspect-[2/3] rounded-t-full p-2.5 sm:p-3 bg-gradient-to-b from-gold-300 via-gold-500 to-noir-900 border border-gold-400 shadow-2xl group cursor-pointer"
+        >
           <div className="relative w-full h-full rounded-t-full overflow-hidden bg-noir-900">
             <img
               src="/VP2.png"
@@ -28,9 +34,12 @@ export default function FinalHero() {
               decoding="async"
             />
             <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-noir-900 via-noir-900/60 to-transparent pointer-events-none" />
+
+            {/* Glass Glare Sheen Overlay */}
+            <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/15 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-[1200ms] ease-out pointer-events-none z-10" />
           </div>
 
-          <div className="absolute -bottom-6 inset-x-2 sm:inset-x-6 bg-noir-900/95 border border-gold-400/60 py-3 px-4 rounded-xl shadow-xl space-y-0.5">
+          <div className="absolute -bottom-6 inset-x-2 sm:inset-x-6 bg-noir-900/95 border border-gold-400/60 py-3 px-4 rounded-xl shadow-xl space-y-0.5 z-20">
             <h1 className="font-cinzel text-base sm:text-xl font-bold tracking-[0.12em] text-gold-gradient">
               VIKKI & PAPPU
             </h1>
@@ -38,7 +47,7 @@ export default function FinalHero() {
               Two Souls • One Beautiful Forever
             </p>
           </div>
-        </div>
+        </motion.div>
 
         {/* Subtitles & Dates */}
         <div className="pt-8 space-y-3">

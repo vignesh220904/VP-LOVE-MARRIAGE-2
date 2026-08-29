@@ -31,16 +31,18 @@ export default function PremiumFrame() {
           </p>
         </div>
 
-        {/* Ornate Gold Royal Frame Container: GK7.png */}
+        {/* Ornate Gold Royal Frame Container: VP1.png */}
         <motion.div
           initial={{ opacity: 0, scale: 0.9 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
-          transition={{ duration: 1.4, ease: [0.16, 1, 0.3, 1] }}
-          className="relative max-w-xl mx-auto w-full p-4 sm:p-6 rounded-3xl bg-gradient-to-b from-[#D4AA52] via-[#8A6726] to-[#3D2C0C] shadow-[0_30px_100px_rgba(0,0,0,0.95)] border-4 border-[#FFE49E]"
+          whileHover={{ rotateY: 6, rotateX: -3, scale: 1.02 }}
+          style={{ perspective: 1200, transformStyle: "preserve-3d" }}
+          transition={{ duration: 0.8, ease: "easeOut" }}
+          className="relative max-w-xl mx-auto w-full p-4 sm:p-6 rounded-3xl bg-gradient-to-b from-[#D4AA52] via-[#8A6726] to-[#3D2C0C] shadow-[0_30px_100px_rgba(0,0,0,0.95)] border-4 border-[#FFE49E] group cursor-pointer"
         >
           {/* Inner Ornate Filigree Border */}
-          <div className="relative w-full aspect-[3/4] rounded-2xl overflow-hidden border-2 border-gold-300/60 bg-noir-900 shadow-inner group">
+          <div className="relative w-full aspect-[3/4] rounded-2xl overflow-hidden border-2 border-gold-300/60 bg-noir-900 shadow-inner">
             
             {/* Genuine VP1.png Asset */}
             <motion.img
@@ -52,8 +54,11 @@ export default function PremiumFrame() {
             {/* Subtle Vignette & Light Flares */}
             <div className="absolute inset-0 bg-gradient-to-tr from-noir-900/30 via-transparent to-gold-400/20 pointer-events-none" />
 
+            {/* Glass Glare Sheen Overlay */}
+            <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-[1500ms] ease-out pointer-events-none z-10" />
+
             {/* Bottom Plaque Badge */}
-            <div className="absolute bottom-4 inset-x-8 bg-noir-900/90 backdrop-blur-md border border-gold-400/50 py-2.5 px-4 rounded-xl shadow-xl flex items-center justify-between">
+            <div className="absolute bottom-4 inset-x-8 bg-noir-900/90 backdrop-blur-md border border-gold-400/50 py-2.5 px-4 rounded-xl shadow-xl flex items-center justify-between z-20">
               <div>
                 <p className="font-cinzel text-[11px] font-bold text-gold-gradient tracking-wider text-left">
                   VIKKI & PAPPU

@@ -56,9 +56,14 @@ export default function CoupleSection() {
             </div>
           </div>
 
-          {/* Center Column: GK3.png Inside Large Ornate Arch */}
+          {/* Center Column: VP3.png Inside Large Ornate Arch */}
           <div className="lg:col-span-8 flex justify-center order-1 lg:order-2">
-            <div className="relative w-full max-w-[280px] sm:max-w-[340px] md:max-w-md aspect-[2/3] rounded-t-full p-2.5 sm:p-3.5 bg-gradient-to-b from-gold-400/30 via-gold-600/15 to-noir-900 border border-gold-400/35 shadow-2xl">
+            <motion.div
+              style={{ perspective: 1000, transformStyle: "preserve-3d" }}
+              whileHover={{ rotateY: 8, rotateX: 4, scale: 1.02 }}
+              transition={{ type: "spring", stiffness: 200, damping: 25 }}
+              className="relative w-full max-w-[280px] sm:max-w-[340px] md:max-w-md aspect-[2/3] rounded-t-full p-2.5 sm:p-3.5 bg-gradient-to-b from-gold-400/30 via-gold-600/15 to-noir-900 border border-gold-400/35 shadow-2xl group cursor-pointer"
+            >
               <div className="relative w-full h-full rounded-t-full overflow-hidden bg-noir-900">
                 <img
                   src="/VP3.png"
@@ -68,6 +73,9 @@ export default function CoupleSection() {
                   decoding="async"
                 />
                 <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-noir-900 via-noir-900/50 to-transparent pointer-events-none" />
+
+                {/* Glass Glare Sheen Overlay */}
+                <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/15 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-[1200ms] ease-out pointer-events-none z-10" />
               </div>
 
               <div className="absolute -bottom-3 right-4 sm:right-6 bg-noir-900/90 px-4 py-1.5 rounded-lg border border-gold-400/40 shadow-lg text-left hidden sm:block">
@@ -75,7 +83,7 @@ export default function CoupleSection() {
                   Vikki & Pappu
                 </p>
               </div>
-            </div>
+            </motion.div>
           </div>
 
         </div>

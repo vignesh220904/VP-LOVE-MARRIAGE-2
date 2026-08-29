@@ -80,11 +80,13 @@ export default function HeroSection() {
 
         {/* Right Column: Hero Couple Portrait (GK1.png) */}
         <motion.div
-          style={{ y: yCouple }}
-          className="flex-1 relative flex justify-center items-center w-full max-w-[320px] sm:max-w-[380px] md:max-w-[420px]"
+          style={{ y: yCouple, perspective: 1000, transformStyle: "preserve-3d" }}
+          whileHover={{ rotateY: -8, rotateX: 4, scale: 1.02 }}
+          transition={{ type: "spring", stiffness: 200, damping: 25 }}
+          className="flex-1 relative flex justify-center items-center w-full max-w-[320px] sm:max-w-[380px] md:max-w-[420px] group cursor-pointer"
         >
           {/* Ornate Arch Framing Box */}
-          <div className="relative w-full aspect-[2/3] rounded-t-full p-2.5 sm:p-3 bg-gradient-to-b from-gold-500/30 via-gold-700/10 to-transparent gold-border-glow">
+          <div className="relative w-full aspect-[2/3] rounded-t-full p-2.5 sm:p-3 bg-gradient-to-b from-gold-500/30 via-gold-700/10 to-transparent gold-border-glow shadow-[0_20px_50px_rgba(200,157,75,0.15)]">
             
             <div className="relative w-full h-full rounded-t-full overflow-hidden bg-noir-900 shadow-2xl">
               {/* Couple Image VP1.png */}
@@ -101,6 +103,9 @@ export default function HeroSection() {
 
               {/* Subtle Golden Radial Glow Overlay */}
               <div className="absolute inset-0 bg-gradient-to-tr from-gold-500/10 via-transparent to-gold-300/10 pointer-events-none" />
+
+              {/* Glass Glare Sheen Overlay */}
+              <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/15 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-[1200ms] ease-out pointer-events-none z-10" />
             </div>
 
             {/* Corner Decorative Ornaments */}

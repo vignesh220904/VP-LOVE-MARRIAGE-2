@@ -1,4 +1,5 @@
 import React from 'react';
+import { motion } from 'framer-motion';
 import { Heart } from 'lucide-react';
 
 export default function CoupleEntrance() {
@@ -11,7 +12,12 @@ export default function CoupleEntrance() {
         
         {/* Left Column: Couple Entrance Visual (VP4.png) */}
         <div className="flex-1 relative flex justify-center w-full max-w-[280px] sm:max-w-[340px] md:max-w-md">
-          <div className="relative w-full aspect-[2/3] rounded-3xl p-2.5 bg-gradient-to-b from-gold-400/35 via-gold-600/15 to-noir-900 border border-gold-400/40 shadow-2xl">
+          <motion.div
+            style={{ perspective: 1000, transformStyle: "preserve-3d" }}
+            whileHover={{ rotateY: 8, rotateX: 4, scale: 1.02 }}
+            transition={{ type: "spring", stiffness: 200, damping: 25 }}
+            className="relative w-full aspect-[2/3] rounded-3xl p-2.5 bg-gradient-to-b from-gold-400/35 via-gold-600/15 to-noir-900 border border-gold-400/40 shadow-2xl group cursor-pointer"
+          >
             <div className="relative w-full h-full rounded-2xl overflow-hidden bg-noir-900">
               <img
                 src="/VP4.png"
@@ -21,6 +27,9 @@ export default function CoupleEntrance() {
                 decoding="async"
               />
               <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-noir-900 via-noir-900/40 to-transparent pointer-events-none" />
+
+              {/* Glass Glare Sheen Overlay */}
+              <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/15 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-[1200ms] ease-out pointer-events-none z-10" />
             </div>
 
             <div className="absolute -bottom-3 left-1/2 -translate-x-1/2 px-5 py-1 rounded-full bg-noir-900 border border-gold-400/50 shadow-md">
@@ -28,7 +37,7 @@ export default function CoupleEntrance() {
                 Sacred Entrance
               </span>
             </div>
-          </div>
+          </motion.div>
         </div>
 
         {/* Right Column: Poetic Narrative */}

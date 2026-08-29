@@ -104,7 +104,12 @@ export default function StorySection() {
             >
               {/* Visual Frame */}
               <div className="lg:col-span-6 relative flex justify-center">
-                <div className="relative w-full max-w-[280px] sm:max-w-[340px] md:max-w-md aspect-[3/4] rounded-2xl overflow-hidden border border-gold-400/40 shadow-xl">
+                <motion.div
+                  style={{ perspective: 1000, transformStyle: "preserve-3d" }}
+                  whileHover={{ rotateY: -8, rotateX: 4, scale: 1.03 }}
+                  transition={{ type: "spring", stiffness: 200, damping: 25 }}
+                  className="relative w-full max-w-[280px] sm:max-w-[340px] md:max-w-md aspect-[3/4] rounded-2xl overflow-hidden border border-gold-400/40 shadow-xl group cursor-pointer"
+                >
                   <img
                     src={activeChapter.image}
                     alt={`${activeChapter.title} - Vikki & Pappu`}
@@ -113,7 +118,10 @@ export default function StorySection() {
                     decoding="async"
                   />
                   <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-noir-900 via-noir-900/40 to-transparent pointer-events-none" />
-                </div>
+
+                  {/* Glass Glare Sheen Overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/15 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-[1200ms] ease-out pointer-events-none z-10" />
+                </motion.div>
               </div>
 
               {/* Story Narrative */}
