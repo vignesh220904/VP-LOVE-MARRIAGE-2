@@ -116,7 +116,7 @@ export default function GuestWishesModal({ isOpen, onClose }) {
               BLESS VIKKI & PAPPU
             </h3>
             <p className="font-cormorant italic text-sm text-ivory/70">
-              Your heartfelt words and blessings will be sent directly to WhatsApp (9499912508)
+              Your heartfelt words and blessings will be sent directly to WhatsApp
             </p>
           </div>
 
